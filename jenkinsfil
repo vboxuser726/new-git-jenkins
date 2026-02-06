@@ -4,8 +4,8 @@ pipeline {
     stages {
         stage('Git Clone') {
             steps {
-                git branch: 'main',
-                    url: 'git@github.com:vboxuser726/new-git-jenkins.git'
+                echo "Cloning GitHub repo..."
+                checkout scm
             }
         }
     }
